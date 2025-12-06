@@ -1,0 +1,31 @@
+
+body{margin:0;background:#000;color:#fff;font-family:Arial;}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 40px;}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:14px;letter-spacing:1px;}
+.center-logo{text-align:center;}
+.logo{width:70px;margin:auto;display:block;}
+.center-logo h1{font-size:14px;margin-top:5px;letter-spacing:2px;}
+
+.hero{display:flex;justify-content:space-between;padding:60px;}
+.left-block{width:45%;}
+.left-block h2{font-size:34px;font-weight:bold;line-height:1.2;}
+.tagline{letter-spacing:2px;font-size:12px;margin-bottom:20px;}
+.desc{width:80%;font-size:14px;margin:20px 0;}
+.btn{border:1px solid #fff;padding:12px 20px;margin-right:10px;color:#fff;}
+
+.hero-images{display:flex;flex-direction:column;width:40%;gap:20px;}
+.hero-img{width:100%;border-radius:10px;}
+
+.exh-section{text-align:center;padding:40px;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:20px;}
+.grid img{width:100%;border-radius:10px;}
+
+.page-title{padding:30px;font-size:32px;font-weight:bold;text-align:center;}
+.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px;}
+.catalog img{width:100%;border-radius:10px;}
+
+.services{padding:20px;font-size:20px;line-height:2;}
+
+.contact-form{display:flex;flex-direction:column;width:40%;margin:20px auto;}
+.contact-form input,textarea{padding:10px;margin:10px 0;background:#111;border:1px solid #444;color:#fff;}
+button{padding:12px;background:none;border:1px solid #fff;color:#fff;}
